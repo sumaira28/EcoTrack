@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Leaderboard - EcoTrack</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1>🌱 EcoTrack</h1>
+      <div>
+        <a href="/">Home</a>
+        <a href="{{ url_for('dashboard', user_email='test@gmail.com') }}"
+          >Dashboard</a
+        >
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/profile">Profile</a>
+        <a href="/login">Login</a>
+        <a href="/about">About</a>
+        <a href="/signup">Sign Up</a>
+      </div>
+    </nav>
+
+    <!-- Leaderboard Section -->
+    <section class="container">
+      <h2 class="section-title">🏆 Top Eco-Warriors</h2>
+
+      <div class="leaderboard-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Student Name</th>
+              <th>Challenges Done</th>
+              <th>Green Points</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="top-1">
+              <td>🥇 1</td>
+              <td><b>Ayesha Khan</b></td>
+              <td>45</td>
+              <td>1250</td>
+            </tr>
+            <tr class="top-2">
+              <td>🥈 2</td>
+              <td><b>Ali Ahmed</b></td>
+              <td>38</td>
+              <td>1100</td>
+            </tr>
+            <tr class="top-3">
+              <td>🥉 3</td>
+              <td><b>Sara Malik</b></td>
+              <td>32</td>
+              <td>950</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Bilal Raza</td>
+              <td>28</td>
+              <td>800</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Zainab Fatima</td>
+              <td>25</td>
+              <td>750</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer
+      style="
+        background-color: #1b5e20;
+        color: white;
+        padding: 40px 20px;
+        margin-top: 50px;
+      "
+    >
+      <div
+        style="
+          display: flex;
+          justify-content: space-around;
+          flex-wrap: wrap;
+          text-align: left;
+          gap: 20px;
+        "
+      >
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">🌱 EcoTrack</h3>
+          <p style="font-size: 14px; color: #ccc">
+            Small steps towards a greener tomorrow.<br />Join the movement
+            today!
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Quick Links</h3>
+          <p>
+            <a href="index" style="color: #ccc; text-decoration: none">Home</a>
+          </p>
+          <p>
+            <a href="dashboard" style="color: #ccc; text-decoration: none"
+              >Dashboard</a
+            >
+          </p>
+          <p>
+            <a href="leaderboard" style="color: #ccc; text-decoration: none"
+              >Leaderboard</a
+            >
+          </p>
+          <p>
+            <a href="profile" style="color: #ccc; text-decoration: none"
+              >Profile</a
+            >
+          </p>
+          <p>
+            <a href="about" style="color: #ccc; text-decoration: none">About</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Contact</h3>
+          <p style="font-size: 14px; color: #ccc">
+            📧 sumairalatif018@ecotrack.com
+          </p>
+          <p style="font-size: 14px; color: #ccc">📍 University Campus</p>
+        </div>
+      </div>
+      <hr style="border: 0.5px solid #2e7d32; margin: 20px 0" />
+      <p style="text-align: center; font-size: 14px; color: #a8e6cf">
+        © 2026 EcoTrack | All Rights Reserved
+      </p>
+    </footer>
+    <script scr="script.js"></script>
+  </body>
+</html>

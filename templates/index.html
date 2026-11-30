@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoTrack - Save the Planet</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1 class="logo-text"><span class="logo-icon">🌱</span> EcoTrack</h1>
+      <div>
+        <a href="/">Home</a>
+        <a href="{{ url_for('dashboard', user_email='test@gmail.com') }}">Dashboard</a>
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/profile">Profile</a>
+        <a href="/login">Login</a>
+        <a href="/about">About</a>
+        <a href="/signup">Sign Up</a>
+      </div>
+    </nav>
+
+    <section
+      class="hero"
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-align: left;
+        padding: 60px 8%;
+      "
+    >
+      <div style="flex: 1; padding-right: 30px">
+        <h2>Small Steps, Big Impact 🌍</h2>
+        <p>
+          Join the movement. Complete daily eco-challenges and save our planet.
+        </p>
+        <a href="dashboard" class="btn">Start Your Journey</a>
+      </div>
+
+      <div style="flex: 1; text-align: right">
+        <img
+          src="/static/photo-1542601906990-b4d3fb778b09.avif"
+          alt="Save Earth"
+          style="
+            width: 100%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+          "
+        />
+      </div>
+    </section>
+    <!-- Stats Section (Naya) -->
+    <section class="stats-section">
+      <div class="stat-box">
+        <h2>10,000+</h2>
+        <p>Trees Planted</p>
+      </div>
+      <div class="stat-box">
+        <h2>5,000+</h2>
+        <p>Active Students</p>
+      </div>
+      <div class="stat-box">
+        <h2>50,000+</h2>
+        <p>Challenges Completed</p>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="container">
+      <h2 class="section-title">How EcoTrack Works</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>🎯 Daily Challenges</h3>
+          <p>
+            Get simple eco-friendly tasks every day. Like "Skip plastic bags" or
+            "Save water".
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>⭐ Earn Green Points</h3>
+          <p>
+            Complete challenges to earn points. The more you do, the higher your
+            rank gets!
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>🏆 Compete & Win</h3>
+          <p>
+            Compete with other students on the leaderboard and become the
+            Eco-Champion.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Eco Tips Section (Naya) -->
+    <section class="container" style="background-image: url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); background-size: cover; background-position: center; padding: 50px 20px;"></section>
+      <h2 class="section-title">💡 Quick Eco-Tips</h2>
+      <div class="cards">
+        <div class="card" style="border-left: 5px solid #2e7d32">
+          <img src="/static/WhatsApp Image 2-11-24 at 10.31.40 PM.jpeg" class="tip-img" style="width: 100; border-radius: 10px; margin-bottom: 15px;">
+          <h3>🚿 Take Shorter Showers</h3>
+           
+          <h3>🔌 Unplug Devices</h3>
+          <p>
+            Jab phone charge ho jaye, toh charger ko plug se nikal dein. Isse
+            "Vampire Energy" waste nahi hoti.
+          </p>
+        </div>
+
+        <div class="card" style="border-left: 5px solid #2e7d32">
+          <img src="/static/WhatsApp Image 2026-11-at 10.31.39 PM.jpeg"class="tip-img" style="width: 100; border-radius: 10px; margin-bottom: 15px;">
+          <h3>🚿 Take Shorter Showers</h3> 
+          <h3>🛍️ Carry Your Own Bag</h3>
+          <p>
+            Market jate waqt kapre ka thaila le kar jayein. Plastic bags mitti
+            mein 500 saal tak nahi ghulte.
+          </p>
+        </div>
+
+        <div class="card" style="border-left: 5px solid #2e7d32">
+          <img src="/static/WhatsApp Image 2026-11-24 at 10.31.39 PM.jpeg" class="tip-img" style="width: 100; border-radius: 10px; margin-bottom: 15px;">
+          <h3>🚿 Take Shorter Showers</h3>
+          <p>
+            Nahate waqt 2 minute kam time lein. Isse hazaron litre saaf paani
+            bachaya ja sakta hai.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonials Section (Naya) -->
+    <section class="container">
+      <h2 class="section-title">What Students Say 🎓</h2>
+      <div class="cards">
+        <div class="card testimonial-card">
+          <p>
+            "EcoTrack ne meri life change kar di! Rozana challenges complete
+            karke mujhe acha lagta hai ke main planet ki madad kar rahi hoon."
+          </p>
+          <h3>- Ayesha (CS Student)</h3>
+        </div>
+
+        <div class="card testimonial-card">
+          <p>
+            "Mujhe nahi pata tha paani bachana itna aasan hai. Ye website khel
+            (game) ki tarah hai, isliye rozana aata hoon."
+          </p>
+          <h3>- Ali (Engineering)</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join the Movement (Naya) -->
+    <section class="join-section">
+      <h2>Ready to Save the Planet? 🌍</h2>
+      <p>Join 5,000+ students who are making a difference every single day.</p>
+      <a
+        href="login"
+        class="btn"
+        style="background-color: #1b5e20; color: white"
+        >Sign Up Now</a
+      >
+    </section>
+    <footer
+      style="
+        background-color: #1b5e20;
+        color: white;
+        padding: 40px 20px;
+        margin-top: 50px;
+      "
+    >
+      <div
+        style="
+          display: flex;
+          justify-content: space-around;
+          flex-wrap: wrap;
+          text-align: left;
+          gap: 20px;
+        "
+      >
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">🌱 EcoTrack</h3>
+          <p style="font-size: 14px; color: #ccc">
+            Small steps towards a greener tomorrow.<br />Join the movement
+            today!
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Quick Links</h3>
+          <p>
+            <a href="index" style="color: #ccc; text-decoration: none">Home</a>
+          </p>
+          <p>
+            <a href="dashboard" style="color: #ccc; text-decoration: none"
+              >Dashboard</a
+            >
+          </p>
+          <p>
+            <a href="leaderboard" style="color: #ccc; text-decoration: none"
+              >Leaderboard</a
+            >
+          </p>
+          <p>
+            <a href="profile" style="color: #ccc; text-decoration: none"
+              >Profile</a
+            >
+          </p>
+          <p>
+            <a href="about." style="color: #ccc; text-decoration: none"
+              >About</a
+            >
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Contact</h3>
+          <p style="font-size: 14px; color: #ccc">
+            📧 sumairalatif018@ecotrack.com
+          </p>
+          <p style="font-size: 14px; color: #ccc">📍 University Campus</p>
+        </div>
+      </div>
+      <hr style="border: 0.5px solid #2e7d32; margin: 20px 0" />
+      <p style="text-align: center; font-size: 14px; color: #a8e6cf">
+        © 2026 EcoTrack | All Rights Reserved
+      </p>
+    </footer>
+    <script scr="script.js"></script>
+  </body>
+</html>

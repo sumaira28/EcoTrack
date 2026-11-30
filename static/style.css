@@ -1,0 +1,542 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4fdf4;
+    /* Halka green background */
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #2e7d32;
+    /* Dark Green */
+    color: white;
+}
+
+/* Modern Navbar Setup */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    /* Naam left par, Links right par */
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #2e7d32;
+    /* Proper Green Background */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Halka sa shadow */
+}
+
+/* "🌱 EcoTrack" Naam ki styling */
+
+}.navbar h1 
+/* Advanced Logo Styling */
+.logo-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    margin: 0;
+    transition: all 0.4s ease;
+
+    /* Text ke peeche ek halka sa glass effect aur shadow */
+    text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Icon (Poudha) ki styling */
+.logo-icon {
+    font-size: 30px;
+    display: inline-block;
+    transition: transform 0.5s ease;
+}
+
+/* Jab mouse logo par aaye */
+.logo-text:hover {
+    color: #a8e6cf !important;
+    /* Halka green */
+    transform: translateY(-2px);
+    /* Thoda upar uthega */
+}
+
+/* Jab mouse aaye to poudha ghoomega (Animation) */
+.logo-text:hover .logo-icon {
+    transform: rotate(20deg) scale(1.2);
+    /* Poudha thirke ga */
+}
+
+/* Links ki styling */
+.navbar a {
+    color: #ffffff !important;
+    /* Links ko bhi White kar diya */
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Jab mouse link par jaye */
+.navbar a:hover {
+    color: #a8e6cf !important;
+    /* Halka green ho jaye */
+}
+
+/* H1 aur Links ke beech ka gap theek karne ke liye */
+.navbar div {
+    display: flex;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #a8e6cf, #dcedc1);
+    color: #1b5e20;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    padding: 12px 30px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.3);
+}
+
+.btn:hover {
+    background-color: #1b5e20;
+}
+
+/* Features / Cards */
+.container {
+    padding: 50px 10%;
+}
+
+.section-title {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid #2e7d32;
+    text-align: center;
+}
+
+.card h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Dashboard Points Box */
+.points-box {
+    background: #e8f5e9;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+    border: 2px dashed #2e7d32;
+}
+
+.points-box h2 {
+    font-size: 40px;
+    color: #1b5e20;
+}
+
+.points-box p {
+    font-size: 16px;
+    color: #555;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2e7d32;
+    color: white;
+    margin-top: 40px;
+}
+/* Mobile Responsive for Hero */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column !important;
+        text-align: center !important;
+        padding: 40px 5% !important;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero div {
+        padding-right: 0 !important;
+        margin-bottom: 20px;
+    }
+}
+/* Leaderboard Table Style */
+.leaderboard-table {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    /* Corners ko round rakhne ke liye */
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px 20px;
+    font-weight: 600;
+}
+
+td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+/* Hover effect jab mouse le jayein */
+tr:hover {
+    background-color: #f1f8e9;
+}
+
+/* Top 3 Ke liye Special Colors */
+.top-1 {
+    background-color: #fff9c4;
+    /* Light Gold */
+    font-size: 18px;
+}
+
+.top-2 {
+    background-color: #f5f5f5;
+    /* Light Silver */
+    font-size: 17px;
+}
+
+.top-3 {
+    background-color: #ffe0b2;
+    /* Light Bronze */
+    font-size: 16px;
+}
+/* --- Profile Page Styles --- */
+.profile-header {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    border-left: 8px solid #2e7d32;
+}
+
+.profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 25px;
+    border: 3px solid #a8e6cf;
+}
+
+.profile-header h2 {
+    color: #1b5e20;
+    margin-bottom: 5px;
+}
+
+.profile-header p {
+    color: #666;
+    font-size: 15px;
+}
+
+.join-date {
+    font-size: 13px !important;
+    color: #999 !important;
+    margin-top: 5px;
+}
+
+.badge-card {
+    background: #fff8e1;
+    /* Halka yellow badge look */
+    border: 1px solid #ffe082;
+    border-top: 5px solid #ffb300;
+}
+
+.badge-card h3 {
+    color: #ff8f00;
+}
+
+/* --- Home Page Stats Section --- */
+.stats-section {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1b5e20;
+    /* Dark Green */
+    color: white;
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.stat-box h2 {
+    font-size: 35px;
+    margin-bottom: 5px;
+    color: #a8e6cf;
+    /* Light Green text */
+}
+
+.stat-box p {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+/* Mobile View ke liye Stats ko adjust karna */
+@media (max-width: 768px) {
+    .stats-section {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 5%;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-pic {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+/* --- Advanced Profile Page Styles --- */
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info .role {
+    color: #2e7d32;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* Profile Grid Layout (Left: Badges, Right: Activity) */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Activity List Styling */
+.activity-list {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    font-size: 24px;
+    background: #e8f5e9;
+    padding: 10px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.activity-item h4 {
+    color: #333;
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.activity-item p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Mobile View Adjustments */
+@media (max-width: 768px) {
+    .profile-grid {
+        grid-template-columns: 1fr;
+        /* Mobile par ek ke neeche ek aayega */
+    }
+
+    .stats-section {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .stat-box {
+        width: 45%;
+    }
+}
+/* Login Form Styling */
+.form-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid #2e7d32;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-box input:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 8px rgba(46, 125, 50, 0.2);
+}
+
+.form-box button {
+    background-color: #2e7d32;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+    padding: 12px;
+}
+
+.form-box button:hover {
+    background-color: #1b5e20;
+}
+/* Progress Bar Styling */
+.progress-container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+}
+
+.progress-bg {
+  width: 100%;
+  height: 15px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 60%; /* 3 out of 5 = 60% */
+  background: linear-gradient(90deg, #4caf50, #2e7d32);
+  border-radius: 10px;
+  transition: width 1s ease-in-out;
+}
+/* Join the Movement Section */
+.join-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #a8e6cf, #dcedc1); /* Halka green gradient */
+  margin-top: 40px;
+  border-top: 5px solid #2e7d32;
+}
+
+.join-section h2 {
+  font-size: 32px;
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+.join-section p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 25px;
+}
+/* Pictures ka size fix karne ke liye */
+.tip-img {
+    width: 100%;
+    height: 180px; /* Ye height hai, aap isko kam ya zyada kar sakti hain */
+    object-fit: cover; /* Isse picture stretch nahi hogi, balke box mein perfectly fit hogi */
+    border-radius: 10px;
+    margin-bottom: 15px;
+}

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard - EcoTrack</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1>🌱 EcoTrack</h1>
+      <div>
+        <a href="/">Home</a>
+        <a href="{{ url_for('dashboard', user_email='test@gmail.com') }}"
+          >Dashboard</a
+        >
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/profile">Profile</a>
+        <a href="/login">Login</a>
+        <a href="/about">About</a>
+        <a href="/signup">Sign Up</a>
+      </div>
+    </nav>
+
+    <section class="container">
+      <div class="points-box">
+        <!-- Yahan ID theek kar di hai -->
+        <h2 id="total-points">0</h2>
+        <p>Total Green Points Earned 🌿</p>
+      </div>
+
+      <h2 class="section-title" style="text-align: left; margin-bottom: 15px">
+        Today's Challenge
+      </h2>
+
+      <!-- Cards Container Start -->
+      <div class="cards">
+        <div class="card" style="border-top: 5px solid #f39c12">
+          <h3>🚰 Save Water</h3>
+          <p>Turn off the tap while brushing your teeth today.</p>
+          <!-- Yahan onclick mein (this) add kar diya hai -->
+          <button
+            class="btn"
+            onclick="completeChallenge(this)"
+            style="padding: 8px 20px; font-size: 14px; margin-top: 15px"
+          >
+            Mark as Done
+          </button>
+        </div>
+
+        <div class="card" style="border-top: 5px solid #3498db">
+          <h3>♻️ Use Reusable Bag</h3>
+          <p>Say no to plastic bags when buying groceries today.</p>
+          <button
+            class="btn"
+            onclick="completeChallenge(this)"
+            style="padding: 8px 20px; font-size: 14px; margin-top: 15px"
+          >
+            Mark as Done
+          </button>
+        </div>
+
+        <div class="card" style="border-top: 5px solid #2ecc71">
+          <h3>💡 Save Electricity</h3>
+          <p>Turn off extra lights and fans in your room for one hour.</p>
+          <button
+            class="btn"
+            onclick="completeChallenge(this)"
+            style="padding: 8px 20px; font-size: 14px; margin-top: 15px"
+          >
+            Mark as Done
+          </button>
+        </div>
+
+        <div class="card" style="border-top: 5px solid #9b59b6">
+          <h3>🚶 Walk Instead of Driving</h3>
+          <p>
+            Walk or cycle for short distances instead of using a bike or car.
+          </p>
+          <button
+            class="btn"
+            onclick="completeChallenge(this)"
+            style="padding: 8px 20px; font-size: 14px; margin-top: 15px"
+          >
+            Mark as Done
+          </button>
+        </div>
+
+        <div class="card" style="border-top: 5px solid #e74c3c">
+          <h3>🗑️ Clean Your Area</h3>
+          <p>
+            Pick up 3 pieces of trash from your campus or street and throw them
+            in the bin.
+          </p>
+          <button
+            class="btn"
+            onclick="completeChallenge(this)"
+            style="padding: 8px 20px; font-size: 14px; margin-top: 15px"
+          >
+            Mark as Done
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="progress-container" style="margin-top: 40px">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+          "
+        >
+          <h3 style="color: #2e7d32; font-size: 18px">Aaj Ka Target 🎯</h3>
+          <!-- Is text ko ID de dein -->
+          <span id="progress-text" style="font-weight: bold; color: #1b5e20"
+            >0 / 5 Completed</span
+          >
+        </div>
+        <div class="progress-bg">
+          <!-- Is line ko ID de dein -->
+          <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      style="
+        background-color: #1b5e20;
+        color: white;
+        padding: 40px 20px;
+        margin-top: 50px;
+      "
+    >
+      <div
+        style="
+          display: flex;
+          justify-content: space-around;
+          flex-wrap: wrap;
+          text-align: left;
+          gap: 20px;
+        "
+      >
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">🌱 EcoTrack</h3>
+          <p style="font-size: 14px; color: #ccc">
+            Small steps towards a greener tomorrow.<br />Join the movement
+            today!
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Quick Links</h3>
+          <p>
+            <a href="index" style="color: #ccc; text-decoration: none">Home</a>
+          </p>
+          <p>
+            <a href="dashboard" style="color: #ccc; text-decoration: none"
+              >Dashboard</a
+            >
+          </p>
+          <p>
+            <a href="leaderboard" style="color: #ccc; text-decoration: none"
+              >Leaderboard</a
+            >
+          </p>
+          <p>
+            <a href="profile" style="color: #ccc; text-decoration: none"
+              >Profile</a
+            >
+          </p>
+          <p>
+            <a href="about" style="color: #ccc; text-decoration: none">About</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Contact</h3>
+          <p style="font-size: 14px; color: #ccc">
+            📧 sumairalatif018@ecotrack.com
+          </p>
+          <p style="font-size: 14px; color: #ccc">📍 University Campus</p>
+        </div>
+      </div>
+      <hr style="border: 0.5px solid #2e7d32; margin: 20px 0" />
+      <p style="text-align: center; font-size: 14px; color: #a8e6cf">
+        © 2026 EcoTrack | All Rights Reserved
+      </p>
+    </footer>
+
+    <!-- JavaScript Code -->
+
+    <script>
+      function completeChallenge(button) {
+        // Button ko green aur disabled karna
+        button.innerHTML = "Completed ✅";
+        button.style.backgroundColor = "#2e7d32";
+        button.disabled = true;
+
+        // Points nikalna
+        let pointsElement = document.getElementById("total-points");
+        let currentPoints = parseInt(pointsElement.innerText);
+        if (isNaN(currentPoints)) {
+          currentPoints = 0;
+        }
+
+        let newPoints = currentPoints + 10;
+        pointsElement.innerText = newPoints;
+
+        // Progress Bar update karna
+        let completedButtons = document.querySelectorAll(
+          "button.btn[disabled]",
+        );
+        let completedCount = completedButtons.length;
+        let totalChallenges = 5;
+        document.getElementById("progress-text").innerText =
+          completedCount + " / " + totalChallenges + " Completed";
+        let percentage = (completedCount / totalChallenges) * 100;
+        document.getElementById("progress-fill").style.width = percentage + "%";
+
+        // 🌟 SABSE IMPORTANT: Python ko points aur email bhejna
+        let userEmail = "{{ email }}"; // HTML se email utha raha hai
+
+        fetch("/update_points", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ points: newPoints, email: userEmail }),
+        })
+          .then((response) => response.json())
+          .then((data) => {
+            if (data.status === "success") {
+              console.log("Points saved to database!");
+            }
+          })
+          .catch((error) => console.error("Error:", error));
+
+        alert("Shabash! Aapne 10 Green Points kamaye. 🌿");
+      }
+    </script>
+  </body>
+</html>

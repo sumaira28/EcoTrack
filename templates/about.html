@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>About Us - EcoTrack</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1 class="logo-text">🌱 EcoTrack</h1>
+      <div>
+        <h1 class="logo-text"><span class="logo-icon">🌱</span> EcoTrack</h1>
+      <div>
+        
+        
+        <a href="/">Home</a>
+        <a href="{{ url_for('dashboard', user_email='test@gmail.com') }}">Dashboard</a>
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/profile">Profile</a>
+        <a href="/login">Login</a>
+        <a href="/about">About</a>
+        <a href="/signup">Sign Up</a>
+      </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="container">
+      <h2 class="section-title">About EcoTrack 🌍</h2>
+
+      <div class="cards" style="grid-template-columns: 1fr">
+        <!-- Project Mission -->
+        <div class="card" style="text-align: left; padding: 30px">
+          <h3 style="font-size: 24px">Our Mission</h3>
+          <p style="font-size: 16px; line-height: 1.8">
+            EcoTrack is a gamified web platform designed to encourage students
+            to take small, daily steps towards protecting our environment. We
+            believe that small actions—like turning off a tap or refusing a
+            plastic bag—can collectively make a massive impact. By turning
+            eco-friendly habits into fun daily challenges and points, we aim to
+            build a greener, more responsible campus community.
+          </p>
+        </div>
+
+        <!-- Developer Info -->
+        <div class="card" style="text-align: left; padding: 30px">
+          <h3 style="font-size: 24px">Meet the Developer</h3>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              gap: 20px;
+              margin-top: 15px;
+            "
+          >
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+              alt="Developer"
+              style="
+                width: 80px;
+                height: 80px;
+                border-radius: 50%;
+                background: #e8f5e9;
+              "
+            />
+            <div>
+              <h4 style="color: #2e7d32; font-size: 20px">Sumaira Latif</h4>
+              <p style="color: #666; font-size: 15px">
+                Front-End Developer (HTML/CSS)
+              </p>
+              <p style="color: #666; font-size: 14px">
+                University Project - 2026
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      style=" background-color: #1b5e20; color: white; padding: 40px 20px;
+      margin-top: 50px; " >
+      <div
+        style="
+          display: flex;
+          justify-content: space-around;
+          flex-wrap: wrap;
+          text-align: left;
+          gap: 20px;
+        "
+      >
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">🌱 EcoTrack</h3>
+          <p style="font-size: 14px; color: #ccc">
+            Small steps towards a greener tomorrow.<br />Join the movement
+            today!
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Quick Links</h3>
+          <p>
+            <a href="index" style="color: #ccc; text-decoration: none">Home</a>
+          </p>
+          <p>
+            <a href="dashboard" style="color: #ccc; text-decoration: none"
+              >Dashboard</a
+            >
+          </p>
+          <p>
+            <a href="leaderboard" style="color: #ccc; text-decoration: none"
+              >Leaderboard</a
+            >
+          </p>
+          <p>
+            <a href="profile" style="color: #ccc; text-decoration: none"
+              >Profile</a
+            >
+          </p>
+          <p>
+            <a href="about" style="color: #ccc; text-decoration: none">About</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Contact</h3>
+          <p style="font-size: 14px; color: #ccc">
+            📧 sumairalatif018@ecotrack.com
+          </p>
+          <p style="font-size: 14px; color: #ccc">📍 University Campus</p>
+        </div>
+      </div>
+      <hr style="border: 0.5px solid #2e7d32; margin: 20px 0" />
+      <p style="text-align: center; font-size: 14px; color: #a8e6cf"></p>
+      <p>© 2026 EcoTrack | Designed with ❤️ for the Planet</p>
+    </footer>
+    <script scr="script.js"></script>
+  </body>
+</html>

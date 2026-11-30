@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sign Up - EcoTrack</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1 class="logo-text">🌱 EcoTrack</h1>
+      <div>
+        <a href="/">Home</a>
+        <a href="{{ url_for('dashboard', user_email='test@gmail.com') }}"
+          >Dashboard</a
+        >
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/profile">Profile</a>
+        <a href="/login">Login</a>
+        <a href="/about">About</a>
+      </div>
+    </nav>
+
+    <!-- Signup Form -->
+    <section
+      class="container"
+      style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 70vh;
+      "
+    >
+      <div class="form-box">
+        <h2 style="text-align: center; color: #2e7d32; margin-bottom: 20px">
+          Create Account 📝
+        </h2>
+        <p style="text-align: center; margin-bottom: 20px; color: #666">
+          Join EcoTrack and start saving the planet!
+        </p>
+
+        <form method="POST" action="/signup">
+          <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            placeholder="Create Password"
+            required
+          />
+          <button
+            type="submit"
+            class="btn"
+            style="width: 100%; border-radius: 8px; margin-top: 10px"
+          >
+            Sign Up
+          </button>
+        </form>
+
+        <p style="text-align: center; margin-top: 15px; font-size: 14px">
+          Already have an account?
+          <a href="/login" style="color: #2e7d32; font-weight: bold">Login</a>
+        </p>
+      </div>
+    </section>
+  </body>
+</html>

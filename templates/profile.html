@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Profile - EcoTrack</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1 class="logo-text">🌱 EcoTrack</h1>
+      <div>
+        <a href="/">Home</a>
+        <a href="{{ url_for('dashboard', user_email='test@gmail.com') }}"
+          >Dashboard</a
+        >
+        <a href="/leaderboard">Leaderboard</a>
+        <a href="/profile">Profile</a>
+        <a href="/login">Login</a>
+        <a href="/about">About</a>
+        <a href="/signup">Sign Up</a>
+      </div>
+    </nav>
+
+    <section class="container">
+      <!-- Profile Header -->
+      <div class="profile-header">
+        <img
+          src="/static/ Image 2026-11-29 at 3.23.57 PM.jpeg"
+          alt="User Profile"
+          class="profile-pic"
+        />
+        <div class="profile-info">
+          <h2>Sumaira Latif</h2>
+          <p class="role">🌿 Eco-Warrior | Level 3</p>
+          <p>Computer Science Student</p>
+          <p class="join-date">📅 Joined: 2026</p>
+        </div>
+      </div>
+
+      <!-- User Stats (Naya) -->
+      <div
+        class="stats-section"
+        style="
+          border-radius: 15px;
+          margin-bottom: 40px;
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        "
+      >
+        <div class="stat-box">
+          <h2>{{points}}</h2>
+          <p>Green Points</p>
+        </div>
+        <div class="stat-box">
+          <h2>0</h2>
+          <p>Challenges Done</p>
+        </div>
+        <div class="stat-box">
+          <h2>0 🔥</h2>
+          <p>Day Streak</p>
+        </div>
+        <div class="stat-box">
+          <h2>🌳</h2>
+          <p>Trees Planted</p>
+        </div>
+      </div>
+
+      <div class="profile-grid">
+        <!-- Achievements / Badges -->
+        <div>
+          <h2
+            class="section-title"
+            style="text-align: left; margin-bottom: 15px"
+          >
+            My Eco-Badges 🏅
+          </h2>
+          <div class="cards" style="grid-template-columns: 1fr">
+            <div class="card badge-card">
+              <h3>🌱 Tree Planter</h3>
+              <p>Planted your first tree.</p>
+            </div>
+
+            <div class="card badge-card">
+              <h3>💧 Water Saver</h3>
+              <p>Saved water for 7 days straight.</p>
+            </div>
+
+            <div class="card badge-card">
+              <h3>🔥 10-Day Streak</h3>
+              <p>Completed challenges for 10 days.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity (Naya) -->
+        <div>
+          <h2
+            class="section-title"
+            style="text-align: left; margin-bottom: 15px"
+          >
+            Recent Activity 🕒
+          </h2>
+          <div class="activity-list">
+            <div class="activity-item">
+              <span class="activity-icon">🚰</span>
+              <div>
+                <h4>Completed "Save Water" Challenge</h4>
+                <p>Earned 10 Green Points • Today</p>
+              </div>
+            </div>
+
+            <div class="activity-item">
+              <span class="activity-icon">♻️</span>
+              <div>
+                <h4>Completed "Use Reusable Bag"</h4>
+                <p>Earned 15 Green Points • Yesterday</p>
+              </div>
+            </div>
+
+            <div class="activity-item">
+              <span class="activity-icon">🏅</span>
+              <div>
+                <h4>Unlocked "Tree Planter" Badge</h4>
+                <p>Special Achievement • 2 Days Ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer
+      style="
+        background-color: #1b5e20;
+        color: white;
+        padding: 40px 20px;
+        margin-top: 50px;
+      "
+    >
+      <div
+        style="
+          display: flex;
+          justify-content: space-around;
+          flex-wrap: wrap;
+          text-align: left;
+          gap: 20px;
+        "
+      >
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">🌱 EcoTrack</h3>
+          <p style="font-size: 14px; color: #ccc">
+            Small steps towards a greener tomorrow.<br />Join the movement
+            today!
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Quick Links</h3>
+          <p>
+            <a href="index" style="color: #ccc; text-decoration: none">Home</a>
+          </p>
+          <p>
+            <a href="dashboard" style="color: #ccc; text-decoration: none"
+              >Dashboard</a
+            >
+          </p>
+          <p>
+            <a href="leaderboard" style="color: #ccc; text-decoration: none"
+              >Leaderboard</a
+            >
+          </p>
+          <p>
+            <a href="profile" style="color: #ccc; text-decoration: none"
+              >Profile</a
+            >
+          </p>
+          <p>
+            <a href="about" style="color: #ccc; text-decoration: none">About</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 10px; color: #a8e6cf">Contact</h3>
+          <p style="font-size: 14px; color: #ccc">
+            📧 sumairalatif018@ecotrack.com
+          </p>
+          <p style="font-size: 14px; color: #ccc">📍 University Campus</p>
+        </div>
+      </div>
+      <hr style="border: 0.5px solid #2e7d32; margin: 20px 0" />
+      <p style="text-align: center; font-size: 14px; color: #a8e6cf">
+        © 2026 EcoTrack | All Rights Reserved
+      </p>
+    </footer>
+    <script scr="script.js"></script>
+  </body>
+</html>
